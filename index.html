@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOWNFORCE</title> <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-wrapper">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui-layer">
+            <div id="menu-screen">
+                <h1>SELECT YOUR CAR</h1>
+                <div class="car-grid">
+                    <button class="car-btn" onclick="selectCar('civic_r')">
+                        <h3>HASHI SPORT</h3>
+                        <p>FWD | Balanced</p>
+                    </button>
+                    <button class="car-btn" onclick="selectCar('miata')">
+                        <h3>ROADSTER</h3>
+                        <p>RWD | Lightweight</p>
+                    </button>
+                    <button class="car-btn" onclick="selectCar('mustang')">
+                        <h3>MUSCLE GT</h3>
+                        <p>RWD | High Power</p>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

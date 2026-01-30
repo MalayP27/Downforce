@@ -1,0 +1,48 @@
+body {
+    background: #1a1a1a;
+    color: #eee;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.game-wrapper {
+    position: relative;
+    box-shadow: 0 0 50px rgba(0,0,0,0.8);
+}
+
+canvas {
+    background: #252525;
+    border: 2px solid #444;
+    display: block;
+}
+
+#menu-screen {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 100; /* On top of everything */
+}
+
+.car-grid { display: flex; gap: 20px; }
+
+.car-btn {
+    background: #333;
+    border: 2px solid #e74c3c;
+    color: white;
+    padding: 20px;
+    width: 200px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.2s;
+}
+
+.car-btn:hover { background: #e74c3c; color: black; }
